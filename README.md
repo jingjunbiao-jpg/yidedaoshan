@@ -1,5 +1,7 @@
 # 宜德道善官网 · 数字健康云连锁
 
+**线上地址（GitHub Pages，永久链接）**：https://jingjunbiao-jpg.github.io/yidedaoshan/ ｜ 仓库：https://github.com/jingjunbiao-jpg/yidedaoshan （`main` 分支根目录即站点，已开启 Pages 与 HTTPS，含 `.nojekyll`）
+
 静态多页品牌官网：纯 HTML / CSS / JS，无构建依赖，可直接双击 `yidedaoshan.html` 在浏览器打开。字体已本地自托管（`assets/fonts/` + `assets/css/fonts.css`），**离线也能保持一致的标题排版**，不再依赖 Google Fonts。
 
 ## 页面结构
