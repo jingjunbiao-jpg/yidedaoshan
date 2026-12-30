@@ -639,10 +639,16 @@ body.menu-open .mobile-menu {
 .hero-copy h1 {
   margin: 30px 0 30px;
   font-family: var(--font-serif);
-  font-size: clamp(50px, 6.3vw, 96px);
+  font-size: clamp(50px, 5.9vw, 88px);
   font-weight: 900;
   line-height: 1.1;
   letter-spacing: -0.025em;
+}
+
+/* 每行独立成块并禁止行内折行，避免「善意，」被拆成孤字换行 */
+.hero-line {
+  display: block;
+  white-space: nowrap;
 }
 
 .hero-copy h1 em {
@@ -2423,7 +2429,7 @@ body.menu-open .mobile-menu {
 .contact-hero h1 {
   margin-top: 28px;
   font-family: var(--font-serif);
-  font-size: clamp(40px, 5.2vw, 78px);
+  font-size: clamp(40px, 4.8vw, 70px);
   font-weight: 900;
   line-height: 1.15;
   letter-spacing: -0.02em;
@@ -2941,7 +2947,7 @@ body.menu-open .mobile-menu {
 @media (max-width: 1180px) {
   .site-nav { gap: 24px; }
   .brand-sub { display: none; }
-  .hero-copy h1 { font-size: clamp(48px, 6.6vw, 88px); }
+  .hero-copy h1 { font-size: clamp(46px, 6.2vw, 84px); }
   .hero-stage { height: 590px; }
   .hc-andun { height: 415px; }
   .hc-yxl { height: 300px; }
